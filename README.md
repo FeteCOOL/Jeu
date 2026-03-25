@@ -1,0 +1,2 @@
+# Jeu
+&lt;!DOCTYPE html> &lt;html> &lt;head>   &lt;title>Mon Jeu&lt;/title> &lt;/head> &lt;body>   &lt;h1>Clique le bouton !&lt;/h1>   &lt;button onclick="score++ ; afficher()">Clique ici&lt;/button>   &lt;p id="score">Score: 0&lt;/p>    &lt;script>     let score = 0;     function afficher() {       document.getElementById("score").innerText = "Score: " + score;     }   &lt;/script> &lt;/body> &lt;/html>
